@@ -1,0 +1,19 @@
+{
+  "election_id": "2026",
+  "personeria": [
+    { "id": "PER_01", "nombre": "DIANA CAROLINA CASARRUBIA ANAYA", "curso": "11A", "is_blank": false },
+    { "id": "PER_02", "nombre": "NICOLAS ANDRÉS HURTADO VILLADIEGO", "curso": "11B", "is_blank": false },
+    { "id": "PER_03", "nombre": "MARIANGEL CAMPO AMAYA", "curso": "11C", "is_blank": false },
+    { "id": "PER_04", "nombre": "LILIAN RUIZ ROMERO", "curso": "11D", "is_blank": false },
+    { "id": "PER_05", "nombre": "MARCELA RUIZ DURAN", "curso": "11E", "is_blank": false },
+    { "id": "PER_BL", "nombre": "VOTO EN BLANCO", "curso": "", "is_blank": true }
+  ],
+  "contraloria": [
+    { "id": "CON_01", "nombre": "HILLARY ALVAREZ PÉREZ", "curso": "10A", "is_blank": false },
+    { "id": "CON_02", "nombre": "MARÍA CAMILA CHAVEZ CAMARGO", "curso": "10B", "is_blank": false },
+    { "id": "CON_03", "nombre": "MARIANGEL RIVERA PARRA", "curso": "10C", "is_blank": false },
+    { "id": "CON_04", "nombre": "SARA SOFIA MEZA AGUAS", "curso": "10D", "is_blank": false },
+    { "id": "CON_05", "nombre": "BELINDA ECHAVEZ LOZANO", "curso": "10E", "is_blank": false },
+    { "id": "CON_BL", "nombre": "VOTO EN BLANCO", "curso": "", "is_blank": true }
+  ]
+}

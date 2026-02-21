@@ -1,0 +1,21 @@
+{
+  "election_id": "2026",
+  "mesa_id": "M10",
+  "dispositivo_id": "M10-TAB1",
+  "colegio": "INPOLSA",
+  "admin_pin": "inpolsa.2026",
+  "theme": {
+    "primary": "#0B2D5B",
+    "accent": "#1FA27A",
+    "background": "#FFFFFF"
+  },
+  "ui": {
+    "titulo": "Votación Escolar 2026",
+    "subtitulo": "Personería y Contraloría",
+    "escudo_path": "../shared/assets/escudo-placeholder.svg"
+  },
+  "sync": {
+    "api_base_url": "https://TU-API.example.com",
+    "enabled": true
+  }
+}

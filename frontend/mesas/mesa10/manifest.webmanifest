@@ -1,0 +1,13 @@
+{
+  "name": "Votación INPOLSA 2026 - Mesa M10",
+  "short_name": "Mesa M10",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0B2D5B",
+  "icons": [
+    { "src": "../shared/assets/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml" },
+    { "src": "../shared/assets/icon-512.svg", "sizes": "512x512", "type": "image/svg+xml" }
+  ]
+}

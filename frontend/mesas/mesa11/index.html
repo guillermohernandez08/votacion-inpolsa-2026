@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0B2D5B" />
+  <title>Votación INPOLSA 2026</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="../shared/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-slot" aria-label="Escudo">
+          <img src="../shared/assets/escudo-placeholder.svg" alt="Escudo" />
+        </div>
+        <div>
+          <div class="title" id="titulo">Votación Escolar 2026</div>
+          <div class="subtitle" id="subtitulo">Personería y Contraloría</div>
+        </div>
+      </div>
+      <div class="status" id="estado">Cargando...</div>
+    </header>
+
+    <main class="main">
+      <div id="view"></div>
+    </main>
+
+    <footer class="footer">
+      <small id="mesaLabel">Mesa</small>
+      <button class="link-btn" id="adminBtn" type="button">Admin</button>
+    </footer>
+  </div>
+
+  <script type="module" src="../shared/app.js"></script>
+</body>
+</html>
